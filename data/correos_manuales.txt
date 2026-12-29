@@ -1,0 +1,52 @@
+Buenas tardes Carla,
+Te confirmo que [[NAVIERA|Hapag-Lloyd]] aceptó la reserva [[BOOKING|HLC7204418]] para la palta.
+Son [[EQUIPO|3 x 40' RH]] que salen de [[POL|Paita]] rumbo a [[POD|Rotterdam]].
+Nave [[NAVE|AURORA CHALLENGER]], zarpe [[ETD|18/04/2027]]. El stacking abre el 14/04.
+Saludos
+---
+Booking Confirmation - Ref [[BOOKING|EBKG90311275]]
+Carrier: [[NAVIERA|Evergreen]]
+Vessel: [[NAVE|EVER LAUREL]] 0219-018E
+POL: [[POL|Shenzhen]]
+POD: [[POD|Callao, Peru]]
+ETD: [[ETD|Mar 3, 2027]]
+ETA: Apr 2, 2027
+Equipment: [[EQUIPO|2 x 40HC]] + [[EQUIPO|1 x 20GP]]
+---
+hola, me confirmas el bkg [[BOOKING|252998410]]?? la [[NAVIERA|maersk]] me dice que sale el [[ETD|05-may-2027]] de [[POL|matarani]] a [[POD|antwerp]], [[EQUIPO|2x20dv]]. gracias
+---
+Estimados,
+Se adjunta el booking [[BOOKING|CMI0187733]] de [[NAVIERA|CMA CGM]] para la importación de repuestos.
+Origen: [[POL|Busan]]
+Destino: [[POD|Callao]]
+Nave: [[NAVE|CMA CGM BELEM]]
+Fecha de zarpe: [[ETD|2 de febrero de 2027]]
+Contenedores: [[EQUIPO|1 x 40DV]]
+Transbordo en Manzanillo. Llegada estimada 6 de marzo de 2027.
+---
+Dear Juan, your booking [[BOOKING|ONEYLIMA2041]] with [[NAVIERA|ONE]] is confirmed. We will load [[EQUIPO|4 x 40' HC]] at [[POL|Chancay]] on the [[NAVE|SEASPAN ZAMBEZI]] departing [[ETD|2027-06-21]], transshipping in Busan, final destination [[POD|Yokohama]].
+---
+Asunto: Reprogramación
+La reserva [[BOOKING|MEDU5521098]] con [[NAVIERA|MSC]] ya no sale en la nave anterior.
+Nueva nave: [[NAVE|MSC AGRIGENTO]]
+Nuevo zarpe: [[ETD|11.08.2027]] desde [[POL|Callao]] hacia [[POD|Philadelphia]].
+Equipo: [[EQUIPO|5 x 40RF]]. El cut-off documentario pasa al 09.08.2027.
+---
+RESERVA=[[BOOKING|COSU6390112]]; LINEA=[[NAVIERA|COSCO]]; ORIGEN=[[POL|Ningbo]]; DESTINO=[[POD|Callao]]; SALIDA=[[ETD|30/09/2027]]; EQUIPOS=[[EQUIPO|1 x 20DV]]; ETA=29/10/2027
+---
+Hi, quick update on bkg [[BOOKING|ZIMU2093374]]: [[NAVIERA|ZIM]] rolled it to the [[NAVE|ZIM SAMMY]], new ETD [[ETD|14-Nov-2027]]. Still [[POL|Houston]] to [[POD|Callao]], [[EQUIPO|1x40HQ]]. ETA around 9-Dec-2027.
+---
+Señores, confirmamos el espacio con [[NAVIERA|Yang Ming]], booking [[BOOKING|YMLU8820194]].
+Salida de [[POL|Lirquen]] el [[ETD|7 de octubre de 2027]] con destino a [[POD|Callao]].
+Equipo solicitado: [[EQUIPO|2 cont. 40HC]]. Nave por confirmar.
+---
+BOOKING CONFIRMED
+Line: [[NAVIERA|HMM]]
+Ref: [[BOOKING|HDMULIM44872]]
+From [[POL|Callao]] to [[POD|Busan]] (T/S Manzanillo)
+Vessel [[NAVE|HMM GARNET]] - ETD [[ETD|24/12/2027]] - ETA 30/01/2028
+Units: [[EQUIPO|3 x 20RF]]
+---
+Buen día, la [[NAVIERA|MSC]] confirmó el booking [[BOOKING|177LIM0938276]]. Embarcamos [[EQUIPO|2 x 40HC]] en [[POL|Callao]] el [[ETD|15/07/2027]], nave [[NAVE|MSC ELOANE]], con llegada a [[POD|Valencia]] el 12/08/2027. Recuerden que el VGM se entrega hasta el 12/07/2027.
+---
+Please note your reservation [[BOOKING|HLCULIM2735]] ([[NAVIERA|Hapag-Lloyd]]) is booked on [[NAVE|SANTA CATARINA EXPRESS]]. Loading port [[POL|Matarani]], destination [[POD|Hamburg]]. Departure [[ETD|Aug 22, 2027]]. Containers requested: [[EQUIPO|6 x 20' DV]].

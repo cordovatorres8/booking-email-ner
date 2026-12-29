@@ -1,0 +1,330 @@
+[
+  {
+    "id": "manual-01",
+    "booking": "HLC7204418",
+    "naviera": "Hapag-Lloyd",
+    "nave": "AURORA CHALLENGER",
+    "pol": {
+      "nombre": "Paita",
+      "locode": "PEPAI",
+      "pais": "Perú"
+    },
+    "pod": {
+      "nombre": "Rotterdam",
+      "locode": "NLRTM",
+      "pais": "Países Bajos"
+    },
+    "etd": "2027-04-18",
+    "equipos": [
+      {
+        "cantidad": 3,
+        "tipo": "40RF",
+        "iso6346": "45R1"
+      }
+    ],
+    "revisar": [
+      "POL 'Paita' con confianza baja (0.53)",
+      "ETD '18/04/2027' con confianza baja (0.52)"
+    ]
+  },
+  {
+    "id": "manual-02",
+    "booking": "EBKG90311275",
+    "naviera": "Evergreen",
+    "nave": "EVER LAUREL",
+    "pol": {
+      "nombre": "Shenzhen",
+      "locode": "CNSZX",
+      "pais": "China"
+    },
+    "pod": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "etd": "2027-03-03",
+    "equipos": [
+      {
+        "cantidad": 2,
+        "tipo": "40HC",
+        "iso6346": "45G1"
+      },
+      {
+        "cantidad": 1,
+        "tipo": "20DV",
+        "iso6346": "22G1"
+      }
+    ],
+    "revisar": [
+      "EQUIPO '1 x 20GP' con confianza baja (0.63)"
+    ]
+  },
+  {
+    "id": "manual-03",
+    "booking": "252998410",
+    "naviera": null,
+    "nave": null,
+    "pol": null,
+    "pod": {
+      "nombre": "Antwerp",
+      "locode": "BEANR",
+      "pais": "Bélgica"
+    },
+    "etd": null,
+    "equipos": [],
+    "revisar": [
+      "POD 'antwerp' con confianza baja (0.56)",
+      "falta naviera",
+      "falta pol",
+      "falta etd",
+      "falta equipos"
+    ]
+  },
+  {
+    "id": "manual-04",
+    "booking": "CMI0187733",
+    "naviera": "CMA CGM",
+    "nave": null,
+    "pol": null,
+    "pod": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "etd": null,
+    "equipos": [
+      {
+        "cantidad": 1,
+        "tipo": "40DV",
+        "iso6346": "42G1"
+      }
+    ],
+    "revisar": [
+      "no se pudo leer la fecha ETD '2 de'",
+      "falta pol",
+      "falta etd"
+    ]
+  },
+  {
+    "id": "manual-05",
+    "booking": "ONEYLIMA2041",
+    "naviera": "ONE",
+    "nave": "SEASPAN ZAMBEZI",
+    "pol": {
+      "nombre": "Chancay",
+      "locode": "PECHY",
+      "pais": "Perú"
+    },
+    "pod": {
+      "nombre": "Busan",
+      "locode": "KRPUS",
+      "pais": "Corea del Sur"
+    },
+    "etd": "2027-06-21",
+    "equipos": [
+      {
+        "cantidad": 4,
+        "tipo": "40HC",
+        "iso6346": "45G1"
+      }
+    ],
+    "revisar": [
+      "POD 'Busan' con confianza baja (0.50)"
+    ]
+  },
+  {
+    "id": "manual-06",
+    "booking": "MEDU5521098",
+    "naviera": "MSC",
+    "nave": null,
+    "pol": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "pod": {
+      "nombre": "Philadelphia",
+      "locode": "USPHL",
+      "pais": "Estados Unidos"
+    },
+    "etd": "2027-08-11",
+    "equipos": [
+      {
+        "cantidad": 5,
+        "tipo": "40RF",
+        "iso6346": "45R1"
+      }
+    ],
+    "revisar": [
+      "POD 'Philadelphia' con confianza baja (0.78)"
+    ]
+  },
+  {
+    "id": "manual-07",
+    "booking": null,
+    "naviera": null,
+    "nave": null,
+    "pol": null,
+    "pod": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "etd": null,
+    "equipos": [
+      {
+        "cantidad": 1,
+        "tipo": "20DV",
+        "iso6346": "22G1"
+      }
+    ],
+    "revisar": [
+      "POD 'Callao' con confianza baja (0.59)",
+      "falta booking",
+      "falta naviera",
+      "falta pol",
+      "falta etd"
+    ]
+  },
+  {
+    "id": "manual-08",
+    "booking": null,
+    "naviera": "ZIM",
+    "nave": "ZIM SAMMY",
+    "pol": {
+      "nombre": "Houston",
+      "locode": "USHOU",
+      "pais": "Estados Unidos"
+    },
+    "pod": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "etd": "2027-11-14",
+    "equipos": [
+      {
+        "cantidad": 1,
+        "tipo": "40HC",
+        "iso6346": "45G1"
+      }
+    ],
+    "revisar": [
+      "NAVE 'ZIM SAMMY' con confianza baja (0.63)",
+      "ETD '14-Nov-2027' con confianza baja (0.72)",
+      "falta booking"
+    ]
+  },
+  {
+    "id": "manual-09",
+    "booking": "YMLU8820194",
+    "naviera": "Yang Ming",
+    "nave": null,
+    "pol": null,
+    "pod": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "etd": null,
+    "equipos": [
+      {
+        "cantidad": 2,
+        "tipo": "40HC",
+        "iso6346": "45G1"
+      }
+    ],
+    "revisar": [
+      "falta pol",
+      "falta etd"
+    ]
+  },
+  {
+    "id": "manual-10",
+    "booking": "HDMULIM44872",
+    "naviera": "HMM",
+    "nave": "HMM GARNET",
+    "pol": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "pod": {
+      "nombre": "Busan",
+      "locode": "KRPUS",
+      "pais": "Corea del Sur"
+    },
+    "etd": "2027-12-24",
+    "equipos": [
+      {
+        "cantidad": 3,
+        "tipo": "20RF",
+        "iso6346": "22R1"
+      }
+    ],
+    "revisar": [
+      "NAVE 'HMM GARNET' con confianza baja (0.72)"
+    ]
+  },
+  {
+    "id": "manual-11",
+    "booking": "177LIM0938276",
+    "naviera": "MSC",
+    "nave": "MSC ELOANE",
+    "pol": {
+      "nombre": "Callao",
+      "locode": "PECLL",
+      "pais": "Perú"
+    },
+    "pod": {
+      "nombre": "Valencia",
+      "locode": "ESVLC",
+      "pais": "España"
+    },
+    "etd": "2027-07-15",
+    "equipos": [
+      {
+        "cantidad": 2,
+        "tipo": "40HC",
+        "iso6346": "45G1"
+      }
+    ],
+    "revisar": [
+      "NAVIERA 'MSC' con confianza baja (0.73)",
+      "POL 'Callao' con confianza baja (0.68)",
+      "ETD '15/07/2027' con confianza baja (0.65)",
+      "POD 'Valencia' con confianza baja (0.75)"
+    ]
+  },
+  {
+    "id": "manual-12",
+    "booking": "HLCULIM2735",
+    "naviera": "Hapag-Lloyd",
+    "nave": "SANTA CATARINA EXPRESS",
+    "pol": {
+      "nombre": "Matarani",
+      "locode": "PEMRI",
+      "pais": "Perú"
+    },
+    "pod": {
+      "nombre": "Hamburg",
+      "locode": "DEHAM",
+      "pais": "Alemania"
+    },
+    "etd": null,
+    "equipos": [
+      {
+        "cantidad": 6,
+        "tipo": "20DV",
+        "iso6346": "22G1"
+      }
+    ],
+    "revisar": [
+      "BOOKING 'HLCULIM2735' con confianza baja (0.73)",
+      "NAVE 'SANTA CATARINA EXPRESS' con confianza baja (0.69)",
+      "POL 'Matarani' con confianza baja (0.73)",
+      "POD 'Hamburg' con confianza baja (0.40)",
+      "falta etd"
+    ]
+  }
+]
